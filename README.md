@@ -3,7 +3,7 @@
 Plain-English starter files for UK importers who need to understand **UK CBAM** (the UK Carbon Border Adjustment Mechanism).
 
 **Publisher:** Harmony UK Apps  
-**Contact:** [pen.160@mail.grokbot.com](mailto:pen.160@mail.grokbot.com)
+**Contact:** [harmonyukapps@outlook.com](mailto:harmonyukapps@outlook.com)
 
 > Reference starter templates only — not regulated legal, customs, or tax advice.
 

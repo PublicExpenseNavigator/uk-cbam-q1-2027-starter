@@ -1,0 +1,20 @@
+{
+  "cursor": {
+    "mcpServers": {
+      "cbam-vault": {
+        "url": "https://cbam-vault.pen-160.workers.dev/mcp"
+      }
+    }
+  },
+  "claude_desktop": {
+    "mcpServers": {
+      "cbam-vault": {
+        "command": "npx",
+        "args": [
+          "mcp-remote",
+          "https://cbam-vault.pen-160.workers.dev/mcp"
+        ]
+      }
+    }
+  }
+}

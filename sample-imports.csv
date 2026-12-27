@@ -1,0 +1,7 @@
+declaration_ref,commodity_code,description,tax_point_date,value_gbp,net_mass_kg,origin_country,exemption_reason,exemption_evidence
+CDS-2027-00101,72081000,Hot-rolled steel coils (non-alloy),2027-01-12,24500.00,18200,TR,none,
+CDS-2027-00118,76042100,Aluminium alloy hollow profiles,2027-02-04,19850.50,4120.5,CN,none,
+CDS-2027-00142,25232900,Other Portland cement (bulk),2027-03-19,4900.00,32000,EG,none,
+CDS-2027-00155,76061220,Aluminium sheets (German mill origin),2027-03-25,18000.00,3500,DE,eu_eea_switzerland_origin,Supplier EUR.1 & mill origin cert
+CDS-2027-00161,72044990,Ferrous waste and scrap (excluded),2027-03-28,12000.00,40000,US,none,
+CDS-2027-00179,84818099,Industrial valves (outside CBAM scope),2027-04-02,9500.00,620,JP,none,

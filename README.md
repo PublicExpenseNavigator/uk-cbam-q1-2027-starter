@@ -2,7 +2,7 @@
 
 Plain-English starter files for UK importers who need to understand **UK CBAM** (the UK Carbon Border Adjustment Mechanism).
 
-**Publisher:** Harmony UK Apps  
+**Publisher:** Harmony Compliance  
 **Contact:** [hello@harmonycompliance.co.uk](mailto:hello@harmonycompliance.co.uk)
 
 > Reference starter templates only — not regulated legal, customs, or tax advice.
@@ -81,7 +81,7 @@ The rows in `sample-imports.csv` are **fictional examples**. They are the same s
 
 ## Try it in one click
 
-1. Open [CBAM Vault](https://cbam-vault.pen-160.workers.dev/).
+1. Open [CBAM Vault](https://cbam.harmonycompliance.co.uk/).
 2. Click **Load Sample UK Importer CSV**, or upload `sample-imports.csv` from this repo.
 3. Run the £50,000 threshold and 6-year record check.
 
@@ -93,14 +93,14 @@ MCP is a standard way for an AI assistant, such as Claude Desktop or Cursor, to 
 
 Free MCP endpoint:
 
-`https://cbam-vault.pen-160.workers.dev/mcp`
+`https://cbam.harmonycompliance.co.uk/mcp`
 
 Copy the matching block from [`mcp-config.example.json`](mcp-config.example.json).
 
 - **Cursor:** put the `cursor` block into `.cursor/mcp.json`.
 - **Claude Desktop:** put the `claude_desktop` block into `claude_desktop_config.json`. Claude Desktop uses a small local helper called `mcp-remote`, started with `npx`.
 
-More install notes: [CBAM Vault install page](https://cbam-vault.pen-160.workers.dev/install)
+More install notes: [CBAM Vault install page](https://cbam.harmonycompliance.co.uk/install)
 
 ## Licence and notice
 

@@ -2,7 +2,7 @@
   "cursor": {
     "mcpServers": {
       "cbam-vault": {
-        "url": "https://cbam-vault.pen-160.workers.dev/mcp"
+        "url": "https://cbam.harmonycompliance.co.uk/mcp"
       }
     }
   },
@@ -12,7 +12,7 @@
         "command": "npx",
         "args": [
           "mcp-remote",
-          "https://cbam-vault.pen-160.workers.dev/mcp"
+          "https://cbam.harmonycompliance.co.uk/mcp"
         ]
       }
     }
